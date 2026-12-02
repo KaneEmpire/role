@@ -6,7 +6,7 @@
 <title>Rolê · o Rio em quadrinhos</title>
 <meta name="description" content="Rolê: jogo idle de humor num Rio de Janeiro em quadrinhos. Seu personagem sai no rolê e briga sozinho, até com o jogo fechado. Beta grátis.">
 <meta name="theme-color" content="#1D9E75">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
 <div id="app">
@@ -26,9 +26,9 @@
   </div>
 
   <section class="hud">
-    <div class="row"><span id="lvlTxt">Nível 1 · Capoeirista</span><span id="areaTxt">Copacabana · Tranquilo</span></div>
+    <div class="row"><span id="lvlTxt">Nível 1 · Jogador de Altinha</span><span id="areaTxt">Copacabana · Tranquilo</span></div>
     <div class="bar"><i id="xpBar" class="xp"></i></div>
-    <div class="row"><span>Vida <b id="hpTxt">0</b></span><span>Pique <b id="piqueTxt">8h</b></span></div>
+    <div class="row"><span><span id="hpLbl">Vida</span> <b id="hpTxt">0</b></span><span>Pique <b id="piqueTxt">8h</b></span></div>
     <div class="bar"><i id="hpBar" class="hp"></i></div>
     <div class="bar thin"><i id="piqueBar" class="pique"></i></div>
     <div class="row small"><span id="bossTxt">Arrastão chegando: 0%</span><span id="mateTxt">Mate Tigrão: 5</span></div>
@@ -60,5 +60,6 @@
 <script src="site.js"></script>
 <script src="logic.js"></script>
 <script src="game.js"></script>
+<script src="opening.js"></script>
 </body>
 </html>
